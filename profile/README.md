@@ -11,12 +11,12 @@ Our other projects:
 - ReziApplication - a toolkit for building GPU-powered desktop and web apps. Currently a preview,
   sources coming Q1 2027 (MIT License).
 - ReziEngine - our original solver for Resistance of Materials problems, kept online for archival.
+- wesl-cpp - a C++23 library and toolchain for WESL shaders, an extension of WGSL. Dual licensed
+  Apache-2.0 or MIT.
 
 Our currently unreleased and planned projects include:
-- ReziDraw
-A direct modeling 2D CAD program.
 - ReziConstr
-A C++17 library for solving geometric constraints.
+A C++23 library for 3D geometric constraints.
 
 ## Links
 
